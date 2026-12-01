@@ -21,33 +21,51 @@ Kasper works on xx...
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
+<img src="/images/group/placeholder.svg" alt="Elka Rusta" width="110" height="110">
 <div markdown="1">
-**Name Surname**<br>
+**Elka Rusta**<br>
 *Postdoc*<br>
-Name works on X and Y.
+Elka joined the group in November 2026 after completing her PhD in astrophysics at the University of Florence. Her thesis was on X and Y. Elka's research interests include Z and W. 
 </div>
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
+<img src="/images/group/placeholder.svg" alt="Alex Cameron" width="110" height="110">
 <div markdown="1">
-**Name Surname**<br>
+**Alex Cameron**<br>
+*Postdoc, DAWN Fellow*<br>
+Alex works on X and Y.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/placeholder.svg" alt="Joris Witstok" width="110" height="110">
+<div markdown="1">
+**Joris Witstok**<br>
+*Postdoc, DAWN Fellow*<br>
+Joris works on X and Y.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/placeholder.svg" alt="Chamilla Terp" width="110" height="110">
+<div markdown="1">
+**Chamilla Terp**<br>
 *PhD student*<br>
-Name works on X and Y.
+Chamilla works on X and Y.
 </div>
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
+<img src="/images/group/placeholder.svg" alt="Clara Pollock" width="110" height="110">
 <div markdown="1">
-**Name Surname**<br>
-*MSc student*<br>
-Name works on X and Y.
+**Clara Pollock**<br>
+*PhD student*<br>
+Clara works on X and Y.
 </div>
 </div>
 
-## Alumni
+## Past group members
 
 - **Name Surname** — MSc (year), now at ...
 
