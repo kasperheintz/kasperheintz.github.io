@@ -12,30 +12,38 @@ paste it, and edit. Put photos in images/group/ (any shape; they are cropped to 
 -->
 
 <div class="member" markdown="1">
-<img src="/images/KasperProfile_round.png" alt="Kasper E. Heintz">
+<img src="/images/KasperProfile_round.png" alt="Kasper E. Heintz" width="110" height="110">
 <div markdown="1">
-**Group leader** Kasper E. Heintz is an Associate Professor at DTU Space and leads the Primordial Universe group.
+**Kasper E. Heintz**<br>
+*Group leader*<br>
+Kasper works on xx...
 </div>
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname">
+<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
 <div markdown="1">
-**Postdoc** Name Surname works on X and Y.
+**Name Surname**<br>
+*Postdoc*<br>
+Name works on X and Y.
 </div>
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname">
+<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
 <div markdown="1">
-**PhD student** Name Surname works on X and Y.
+**Name Surname**<br>
+*PhD student*<br>
+Name works on X and Y.
 </div>
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Name Surname">
+<img src="/images/group/placeholder.svg" alt="Name Surname" width="110" height="110">
 <div markdown="1">
-**MSc student** Name Surname works on X and Y.
+**Name Surname**<br>
+*MSc student*<br>
+Name works on X and Y.
 </div>
 </div>
 
