@@ -6,12 +6,37 @@ The **Primordial Universe** group at DTU Space studies the formation and evoluti
 
 ## Members 
 
-<!-- One line per person: - **Name** — role. Short project description. -->
-<div class="people" markdown="1">
-- **Kasper E. Heintz** — Group leader, Associate Professor
-- **Name Surname** — Postdoc. Project description.
-- **Name Surname** — PhD student. Project description.
-- **Name Surname** — MSc student. Project description.
+<!--
+To add a person: copy one block (from <div class="member"> to the second </div>),
+paste it, and edit. Put photos in images/group/ (any shape; they are cropped to a circle).
+-->
+
+<div class="member" markdown="1">
+<img src="/images/KasperProfile_round.png" alt="Kasper E. Heintz">
+<div markdown="1">
+**Group leader** Kasper E. Heintz is an Associate Professor at DTU Space and leads the Primordial Universe group.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/placeholder.svg" alt="Name Surname">
+<div markdown="1">
+**Postdoc** Name Surname works on X and Y.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/placeholder.svg" alt="Name Surname">
+<div markdown="1">
+**PhD student** Name Surname works on X and Y.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/placeholder.svg" alt="Name Surname">
+<div markdown="1">
+**MSc student** Name Surname works on X and Y.
+</div>
 </div>
 
 ## Alumni
