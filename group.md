@@ -21,7 +21,7 @@ Kasper works on xx...
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Elka Rusta" width="110" height="110">
+<img src="/images/group/Elka.jpeg" alt="Elka Rusta" width="110" height="110">
 <div markdown="1">
 **Elka Rusta**<br>
 *Postdoc*<br>
@@ -30,16 +30,7 @@ Elka joined the group in November 2026 after completing her PhD in astrophysics 
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Alex Cameron" width="110" height="110">
-<div markdown="1">
-**Alex Cameron**<br>
-*Postdoc, DAWN Fellow*<br>
-Alex works on X and Y.
-</div>
-</div>
-
-<div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Joris Witstok" width="110" height="110">
+<img src="/images/group/Joris.png" alt="Joris Witstok" width="110" height="110">
 <div markdown="1">
 **Joris Witstok**<br>
 *Postdoc, DAWN Fellow*<br>
@@ -48,7 +39,16 @@ Joris works on X and Y.
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Chamilla Terp" width="110" height="110">
+<img src="/images/group/Alex.png" alt="Alex Cameron" width="110" height="110">
+<div markdown="1">
+**Alex Cameron**<br>
+*Postdoc, DAWN Fellow*<br>
+Alex works on X and Y.
+</div>
+</div>
+
+<div class="member" markdown="1">
+<img src="/images/group/Chamilla.png" alt="Chamilla Terp" width="110" height="110">
 <div markdown="1">
 **Chamilla Terp**<br>
 *PhD student*<br>
@@ -57,7 +57,7 @@ Chamilla works on X and Y.
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/placeholder.svg" alt="Clara Pollock" width="110" height="110">
+<img src="/images/group/Clara.png" alt="Clara Pollock" width="110" height="110">
 <div markdown="1">
 **Clara Pollock**<br>
 *PhD student*<br>
