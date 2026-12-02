@@ -12,7 +12,7 @@ paste it, and edit. Put photos in images/group/ (any shape; they are cropped to 
 -->
 
 <div class="member" markdown="1">
-<img src="/images/KasperProfile_round.png" alt="Kasper E. Heintz" width="110" height="110">
+<img src="/images/AltProfile.png" alt="Kasper E. Heintz" width="110" height="110">
 <div markdown="1">
 **Kasper E. Heintz**<br>
 *Group leader*<br>
