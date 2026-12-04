@@ -16,7 +16,8 @@ paste it, and edit. Put photos in images/group/ (any shape; they are cropped to 
 <div markdown="1">
 **Kasper E. Heintz**<br>
 *Group leader*<br>
-Kasper works on xx...
+Kasper returned to Denmark in 2022 after staying a few years abroad, where he obtained his PhD at the University of Iceland in 2019 and held an individual Rannís Postdoc Fellowship (2019-2022). 
+Kasper's research interests center around the formation and chemical enrichment of the first galaxies, including the neutral gas assembly of early galaxies, to their ISM conditions, star formation properties and their chemical yields.
 </div>
 </div>
 
@@ -26,7 +27,7 @@ Kasper works on xx...
 **Elka Rusta**<br>
 *Postdoc*<br>
 Elka joined the group in November 2026 after completing her PhD in astrophysics at the University of Florence.
-Her thesis was on modeling the emission of early galaxies to interpret JWST observations and identify the signatures of the first stars.
+Her thesis was on theoretically modeling the emission of early galaxies to interpret JWST observations and identify the signatures of the first stars.
 Elka’s research interests include the formation and evolution of the first galaxies, the properties of Population III stars, and the early chemical enrichment.
 </div>
 </div>
@@ -36,7 +37,7 @@ Elka’s research interests include the formation and evolution of the first gal
 <div markdown="1">
 **Joris Witstok**<br>
 *Postdoc, DAWN Fellow*<br>
-Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at the University of Cambridge. He completed his PhD in 2022 at the Kavli Institute for Cosmology/Cavendish Laboratory in Cambridge, working on observations of high-redshift galaxies with ALMA and HST. He is interested in the formation of the first stars and black holes, chemical enrichment of galaxies, and reionisation, now working mainly on JWST observations, and is also an Associate Member of the James Webb Space Telescope NIRSpec Instrument Team. See his [website](https://joriswitstok.github.io) for more info. 
+Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at the University of Cambridge. He completed his PhD in 2022 at the Kavli Institute for Cosmology/Cavendish Laboratory in Cambridge, working on observations of high-redshift galaxies with ALMA and HST. He is interested in the formation of the first stars and black holes, chemical enrichment of galaxies, and reionisation, now working mainly on JWST observations. See his [website](https://joriswitstok.github.io) for more info. 
 </div>
 </div>
 
