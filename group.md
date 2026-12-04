@@ -21,11 +21,13 @@ Kasper works on xx...
 </div>
 
 <div class="member" markdown="1">
-<img src="/images/group/Elka.jpeg" alt="Elka Rusta" width="110" height="110">
+<img src="/images/group/portrait_er.jpeg" alt="Elka Rusta" width="110" height="110">
 <div markdown="1">
 **Elka Rusta**<br>
 *Postdoc*<br>
-Elka joined the group in November 2026 after completing her PhD in astrophysics at the University of Florence. Her thesis was on X and Y. Elka's research interests include Z and W. 
+Elka joined the group in November 2026 after completing her PhD in astrophysics at the University of Florence.
+Her thesis was on modeling the emission of early galaxies to interpret JWST observations and identify the signatures of the first stars.
+Elka’s research interests include the formation and evolution of the first galaxies, the properties of Population III stars, and the early chemical enrichment.
 </div>
 </div>
 
@@ -34,7 +36,7 @@ Elka joined the group in November 2026 after completing her PhD in astrophysics 
 <div markdown="1">
 **Joris Witstok**<br>
 *Postdoc, DAWN Fellow*<br>
-Joris works on X and Y.
+Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at the University of Cambridge. He completed his PhD in 2022 at the Kavli Institute for Cosmology/Cavendish Laboratory in Cambridge, working on observations of high-redshift galaxies with ALMA and HST. He is interested in the formation of the first stars and black holes, chemical enrichment of galaxies, and reionisation, now working mainly on JWST observations, and is also an Associate Member of the James Webb Space Telescope NIRSpec Instrument Team. See his [website](https://joriswitstok.github.io/) for more info. 
 </div>
 </div>
 
@@ -52,7 +54,7 @@ Alex works on X and Y.
 <div markdown="1">
 **Chamilla Terp**<br>
 *PhD student*<br>
-Chamilla works on X and Y.
+Chamilla first joined the group as an MSc student in 2024 and started her PhD in July 2026. Her master’s thesis was on a joint JWST and ALMA analysis of two UV-bright galaxies during the epoch of reionisation. Chamilla’s research interests include the formation and evolution of the first galaxies, the chemical enrichment of early galaxies, and massive galaxy overdensities during reionisation. See her [website](https://www.chamillaterp.com/) for more info. 
 </div>
 </div>
 
