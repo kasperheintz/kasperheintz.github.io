@@ -36,7 +36,7 @@ Elka’s research interests include the formation and evolution of the first gal
 <div markdown="1">
 **Joris Witstok**<br>
 *Postdoc, DAWN Fellow*<br>
-Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at the University of Cambridge. He completed his PhD in 2022 at the Kavli Institute for Cosmology/Cavendish Laboratory in Cambridge, working on observations of high-redshift galaxies with ALMA and HST. He is interested in the formation of the first stars and black holes, chemical enrichment of galaxies, and reionisation, now working mainly on JWST observations, and is also an Associate Member of the James Webb Space Telescope NIRSpec Instrument Team. See his [website](https://joriswitstok.github.io/) for more info. 
+Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at the University of Cambridge. He completed his PhD in 2022 at the Kavli Institute for Cosmology/Cavendish Laboratory in Cambridge, working on observations of high-redshift galaxies with ALMA and HST. He is interested in the formation of the first stars and black holes, chemical enrichment of galaxies, and reionisation, now working mainly on JWST observations, and is also an Associate Member of the James Webb Space Telescope NIRSpec Instrument Team. See his [website](https://joriswitstok.github.io) for more info. 
 </div>
 </div>
 
@@ -54,7 +54,7 @@ Alex works on X and Y.
 <div markdown="1">
 **Chamilla Terp**<br>
 *PhD student*<br>
-Chamilla first joined the group as an MSc student in 2024 and started her PhD in July 2026. Her master’s thesis was on a joint JWST and ALMA analysis of two UV-bright galaxies during the epoch of reionisation. Chamilla’s research interests include the formation and evolution of the first galaxies, the chemical enrichment of early galaxies, and massive galaxy overdensities during reionisation. See her [website](https://www.chamillaterp.com/) for more info. 
+Chamilla first joined the group as an MSc student in 2024 and started her PhD in July 2026. Her master’s thesis was on a joint JWST and ALMA analysis of two UV-bright galaxies during the epoch of reionisation. Chamilla’s research interests include the formation and evolution of the first galaxies, the chemical enrichment of early galaxies, and massive galaxy overdensities during reionisation. See her [website](https://www.chamillaterp.com) for more info. 
 </div>
 </div>
 
@@ -73,4 +73,4 @@ Clara works on X and Y.
 
 ## Join us
 
-We welcome applications from students and postdocs. Open positions are posted on the [News](/) page and on the DTU job portal.
+We welcome applications from students and postdocs. Open positions will be posted on the [News](/) page, and formally on the [DTU job portal](https://www.dtu.dk/english/about/job-and-career/vacant-positions) and the [AAS job register](https://aas.org/jobregister).
