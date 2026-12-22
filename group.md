@@ -46,7 +46,7 @@ Joris joined DAWN and the group as a Fellow in 2024, after being a Postdoc at th
 <div markdown="1">
 **Alex Cameron**<br>
 *Postdoc, DAWN Fellow*<br>
-Alex works on X and Y.
+Alex joined DAWN and the group as a Fellow in 2025, after being a Postdoc at the University of Oxford. He graduated with his PhD in 2021 from the University of Melbourne in 2021, working on the ionized properties and chemical abundances of high-redshift galaxies. His research interests include the formation and properties of (very) massive stars, star-forming regions, and the chemical evolution of the Universe, now mainly relying on JWST observations. See his personal [website](https://alexjcameron.github.io/) for more info. 
 </div>
 </div>
 
@@ -55,7 +55,7 @@ Alex works on X and Y.
 <div markdown="1">
 **Chamilla Terp**<br>
 *PhD student*<br>
-Chamilla first joined the group as an MSc student in 2024 and started her PhD in July 2026. Her master’s thesis was on a joint JWST and ALMA analysis of two UV-bright galaxies during the epoch of reionisation. Chamilla’s research interests include the formation and evolution of the first galaxies, the chemical enrichment of early galaxies, and massive galaxy overdensities during reionisation. See her [website](https://www.chamillaterp.com) for more info. 
+Chamilla first joined the group as an MSc student in 2024 and started her PhD in July 2026. Her master’s thesis was on a joint JWST and ALMA analysis of two UV-bright galaxies during the epoch of reionisation. Chamilla’s research interests include the formation and evolution of the first galaxies, the chemical enrichment of early galaxies, and massive galaxy overdensities during reionisation. Her PhD work mainly focuses on ISM conditions of the first galaxies using observations from JWST and ALMA. See her [website](https://www.chamillaterp.com) for more info. 
 </div>
 </div>
 
@@ -64,7 +64,7 @@ Chamilla first joined the group as an MSc student in 2024 and started her PhD in
 <div markdown="1">
 **Clara Pollock**<br>
 *PhD student*<br>
-Clara works on X and Y.
+Clara joined DAWN and the group as a PhD student in 2024, after obtaining an MPhys degree in Astrophysics from the University of Edinburgh. Her research interests center around the formation and evolution of high-redshift galaxies, and their chemical abundances. Her PhD studies is dedicated to spectroscopic data of high-redshift galaxies observed with JWST, specifically systems with damped Lyman-alpha absorption to uncover the star formation, gas, dust, and chemical properties of galaxies in the early universe.
 </div>
 </div>
 
